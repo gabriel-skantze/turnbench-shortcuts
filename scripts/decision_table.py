@@ -53,8 +53,6 @@ def cell(R, tag, splits=200):
             for sub, idx in SUBSETS.items():
                 add(f"{name}, {sub}", DP.auc(fit(X[kind][A][:, idx], y[A])(X[kind][:, idx])[~A], y[~A]))
         add("VAP", DP.auc(v[~A], y[~A]))
-        Z = np.c_[X["prob"], v]
-        add("VAP + probabilistic VAD, last 5 s", DP.auc(fit(Z[A], y[A])(Z)[~A], y[~A]))
         _b, t, s = DP.best_thr(v[A], y[A])
         add("VAP, balanced accuracy", DP.bacc(v[~A], y[~A], t, s)[0])
     out = {k: float(np.mean(x)) for k, x in rows.items()}

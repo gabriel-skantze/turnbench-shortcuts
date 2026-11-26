@@ -1,4 +1,4 @@
-"""VAD-only logistic baseline at the decision points (Table 3), compared with VAP on the same held-out halves.
+"""VAD-only logistic baseline at the decision points (Sec. 6), compared with VAP on the same held-out halves.
 
     python vad_baseline.py --dataset /path/to/turnbench --cache cache/ --vap vap_probs/
 
