@@ -1,6 +1,6 @@
 # TurnBench shortcuts
 
-Code for the paper "TurnBench Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks" (Gabriel Skantze, 2026).
+Code for the paper "TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks" (Gabriel Skantze, 2026).
 
 This repository contains:
 - the reactive voice-activity rules;
